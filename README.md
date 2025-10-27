@@ -4,10 +4,10 @@ A simple CLI-based LiveKit voice agent using Deepgram for STT/TTS and OpenAI for
 
 ## Features
 
-- 🎤 **Voice Input via CLI**: Speak naturally using `main.py console`
+- 🎤 **Voice Input via CLI**: Speak naturally using `voice_agent.py console`
 - 🔊 **Voice Output**: Get responses with speech
 - 💬 **Conversational**: Natural language interaction
-- ⚙️ **STT/TTS with Deepgram**: High-quality speech processing
+- ⚙️ **STT/TTS with Deepgram**: Using Flux for STT and Aura-2 for TTS
 - 🤖 **LLM with OpenAI**: GPT models for understanding
 - 🔧 **LiveKit Agent**: Traditional LiveKit agent architecture
 
@@ -49,10 +49,10 @@ A simple CLI-based LiveKit voice agent using Deepgram for STT/TTS and OpenAI for
 
 ```bash
 # Start in dev mode (watches for changes)
-uv run python main.py dev
+uv run python voice_agent.py dev
 
 # Or without dev mode
-uv run python main.py
+uv run python voice_agent.py
 ```
 
 ### Connect via Console
@@ -61,7 +61,7 @@ In another terminal:
 
 ```bash
 # Connect using built-in console command
-uv run python main.py console
+uv run python voice_agent.py console
 ```
 
 This will:
@@ -144,19 +144,6 @@ self.config = {
 - Grant microphone permissions
 - Ensure microphone is not used by another app
 - Try restarting the console command
-
-## Development
-
-```bash
-# Run in dev mode (auto-reload on changes)
-uv run python voice_agent.py dev
-
-# Run normally
-uv run python voice_agent.py
-
-# Connect via console
-uv run python voice_agent.py console
-```
 
 ## License
 
