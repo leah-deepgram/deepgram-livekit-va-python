@@ -1,0 +1,4 @@
+livekit-agents[deepgram,openai]~=1.2
+python-dotenv~=1.0.0
+requests>=2.32.5
+beautifulsoup4>=4.14.2
